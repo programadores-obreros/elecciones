@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis Electoral Buenos Aires 2021-2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+    <!-- Firebase SDK -->
+    <script type="module" src="firebase-config.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Análisis Electoral Buenos Aires</h1>
+            <p class="subtitle">Comparación histórica de 4 elecciones (2021-2025) - 15 distritos clave</p>
+        </header>
+
+        <!-- Filtros -->
+        <section class="filters-section">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label for="eleccion-filter">🗳️ Elección:</label>
+                    <select id="eleccion-filter" class="filter-select">
+                        <option value="todas">Todas las elecciones</option>
+                        <option value="2025_legislativas_nacionales">Legislativas Nacionales 2025</option>
+                        <option value="2025_legislativas_provinciales">Legislativas Provinciales 2025</option>
+                        <option value="2023_generales">Generales 2023</option>
+                        <option value="2021_legislativas">Legislativas 2021</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="distrito-filter">📍 Distrito:</label>
+                    <select id="distrito-filter" class="filter-select">
+                        <option value="todos">Todos los distritos</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="partido-filter">🎯 Fuerza Política:</label>
+                    <select id="partido-filter" class="filter-select">
+                        <option value="todas">Todas las fuerzas</option>
+                    </select>
+                </div>
+
+                <button id="reset-filters" class="btn-secondary">🔄 Resetear Filtros</button>
+            </div>
+        </section>
+
+        <!-- Tabs de navegación -->
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="resumen">📈 Resumen</button>
+            <button class="tab-btn" data-tab="comparativa">📊 Comparativa</button>
+            <button class="tab-btn" data-tab="evolucion">📉 Evolución</button>
+            <button class="tab-btn" data-tab="mapas">🗺️ Mapas</button>
+            <button class="tab-btn" data-tab="estadisticas">📐 Estadísticas</button>
+        </nav>
+
+        <!-- Tab: Resumen -->
+        <section id="tab-resumen" class="tab-content active">
+            <h2>Resumen General</h2>
+            <div id="resumen-cards" class="cards-grid"></div>
+            <div id="tabla-resumen" class="table-container"></div>
+        </section>
+
+        <!-- Tab: Comparativa -->
+        <section id="tab-comparativa" class="tab-content">
+            <h2>Comparativa por Distrito</h2>
+            <div class="chart-container">
+                <canvas id="chart-comparativa"></canvas>
+            </div>
+            <div id="tabla-comparativa" class="table-container"></div>
+        </section>
+
+        <!-- Tab: Evolución -->
+        <section id="tab-evolucion" class="tab-content">
+            <h2>Evolución Temporal</h2>
+            <div class="chart-container">
+                <canvas id="chart-evolucion"></canvas>
+            </div>
+            <div id="analisis-crecimiento" class="analysis-container"></div>
+        </section>
+
+        <!-- Tab: Mapas -->
+        <section id="tab-mapas" class="tab-content">
+            <h2>Mapa Electoral de Buenos Aires</h2>
+            <div id="mapa-container" class="map-container">
+                <svg id="mapa-buenos-aires" viewBox="0 0 800 600"></svg>
+            </div>
+            <div id="leyenda-mapa" class="map-legend"></div>
+        </section>
+
+        <!-- Tab: Estadísticas -->
+        <section id="tab-estadisticas" class="tab-content">
+            <h2>Análisis Estadístico</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>📊 Tendencias Generales</h3>
+                    <div id="tendencias-generales"></div>
+                </div>
+                <div class="stat-card">
+                    <h3>📈 Crecimiento por Fuerza</h3>
+                    <div id="crecimiento-fuerzas"></div>
+                </div>
+                <div class="stat-card">
+                    <h3>🎯 Bastiones Electorales</h3>
+                    <div id="bastiones-electorales"></div>
+                </div>
+                <div class="stat-card">
+                    <h3>⚡ Cambios Significativos</h3>
+                    <div id="cambios-significativos"></div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Datos recopilados manualmente de resultados oficiales • 2021-2025 • 15 distritos de Buenos Aires</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

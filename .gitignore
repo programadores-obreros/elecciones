@@ -1,0 +1,50 @@
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+*.log
+
+# Node modules (si agregas en el futuro)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+.directory
+
+# Temporales
+*.tmp
+*.temp
+.cache/
+
+# Python (servidor local)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Backups
+*.bak
+*.backup
+*~
+
+# Credenciales (por si acaso)
+.env
+.env.local
+*.key
+*.pem
+
+# Build (si agregas webpack/build en el futuro)
+dist/
+build/

@@ -1,0 +1,3410 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "lastUpdate": "2025-10-27",
+    "description": "Datos electorales de Argentina para comparación histórica"
+  },
+  "elecciones": {
+    "2025_legislativas_nacionales": {
+      "tipo": "Legislativas Nacionales",
+      "fecha": "2025-10-26",
+      "nombre": "Elecciones Legislativas Nacionales 2025",
+      "categoria": "Diputados Nacionales",
+      "provincias": {
+        "buenos_aires": {
+          "nombre": "Buenos Aires",
+          "codigo": "02",
+          "distritos": {
+            "la_matanza": {
+              "nombre": "La Matanza",
+              "percEscrutado": 98.65,
+              "resultados": [
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 335237,
+                  "porcentaje": 48.44,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 225035,
+                  "porcentaje": 32.52,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 48896,
+                  "porcentaje": 7.06,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 21956,
+                  "porcentaje": 3.17,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 14341,
+                  "porcentaje": 2.04,
+                  "posicion": 5
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 11063,
+                  "porcentaje": 1.59,
+                  "posicion": 6
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 11008,
+                  "porcentaje": 1.59,
+                  "posicion": 7
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 3382,
+                  "porcentaje": 0.49,
+                  "posicion": 8
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 3497,
+                  "porcentaje": 0.51,
+                  "posicion": 9
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 3524,
+                  "porcentaje": 0.50,
+                  "posicion": 10
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 3371,
+                  "porcentaje": 0.48,
+                  "posicion": 11
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 3328,
+                  "porcentaje": 0.48,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 3133,
+                  "porcentaje": 0.45,
+                  "posicion": 13
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 2468,
+                  "porcentaje": 0.35,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 1170,
+                  "porcentaje": 0.17,
+                  "posicion": 15
+                }
+              ]
+            },
+            "lomas_de_zamora": {
+              "nombre": "Lomas de Zamora",
+              "percEscrutado": 98.85,
+              "resultados": [
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 160308,
+                  "porcentaje": 48.28,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 122926,
+                  "porcentaje": 35.03,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 18264,
+                  "porcentaje": 5.21,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 8285,
+                  "porcentaje": 2.36,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 7590,
+                  "porcentaje": 2.16,
+                  "posicion": 5
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 5021,
+                  "porcentaje": 1.43,
+                  "posicion": 6
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 4455,
+                  "porcentaje": 1.25,
+                  "posicion": 7
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 2967,
+                  "porcentaje": 0.84,
+                  "posicion": 8
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 2373,
+                  "porcentaje": 0.67,
+                  "posicion": 9
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 1869,
+                  "porcentaje": 0.53,
+                  "posicion": 10
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1831,
+                  "porcentaje": 0.52,
+                  "posicion": 11
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 1782,
+                  "porcentaje": 0.50,
+                  "posicion": 12
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 1674,
+                  "porcentaje": 0.47,
+                  "posicion": 13
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 1632,
+                  "porcentaje": 0.46,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 570,
+                  "porcentaje": 0.16,
+                  "posicion": 15
+                }
+              ]
+            },
+            "quilmes": {
+              "nombre": "Quilmes",
+              "percEscrutado": 99.05,
+              "resultados": [
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 145377,
+                  "porcentaje": 45.74,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 121603,
+                  "porcentaje": 37.33,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 18364,
+                  "porcentaje": 5.64,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 8615,
+                  "porcentaje": 2.64,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 7648,
+                  "porcentaje": 2.34,
+                  "posicion": 5
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 4345,
+                  "porcentaje": 1.30,
+                  "posicion": 6
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 3753,
+                  "porcentaje": 1.15,
+                  "posicion": 7
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 1512,
+                  "porcentaje": 0.45,
+                  "posicion": 8
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 1818,
+                  "porcentaje": 0.55,
+                  "posicion": 9
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1739,
+                  "porcentaje": 0.53,
+                  "posicion": 10
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 1695,
+                  "porcentaje": 0.52,
+                  "posicion": 11
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 1673,
+                  "porcentaje": 0.51,
+                  "posicion": 12
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 1648,
+                  "porcentaje": 0.50,
+                  "posicion": 13
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 1409,
+                  "porcentaje": 0.43,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 533,
+                  "porcentaje": 0.16,
+                  "posicion": 15
+                }
+              ]
+            },
+            "almirante_brown": {
+              "nombre": "Almirante Brown",
+              "percEscrutado": 98.84,
+              "resultados": [
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 150181,
+                  "porcentaje": 49.14,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 103415,
+                  "porcentaje": 33.65,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 17586,
+                  "porcentaje": 5.72,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 8047,
+                  "porcentaje": 2.61,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 5964,
+                  "porcentaje": 1.94,
+                  "posicion": 5
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 4341,
+                  "porcentaje": 1.41,
+                  "posicion": 6
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 3864,
+                  "porcentaje": 1.23,
+                  "posicion": 7
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 2664,
+                  "porcentaje": 0.83,
+                  "posicion": 8
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 1825,
+                  "porcentaje": 0.59,
+                  "posicion": 9
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 1710,
+                  "porcentaje": 0.55,
+                  "posicion": 10
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 1636,
+                  "porcentaje": 0.53,
+                  "posicion": 11
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 1600,
+                  "porcentaje": 0.52,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1541,
+                  "porcentaje": 0.50,
+                  "posicion": 13
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 1524,
+                  "porcentaje": 0.49,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 517,
+                  "porcentaje": 0.16,
+                  "posicion": 15
+                }
+              ]
+            },
+            "la_plata": {
+              "nombre": "La Plata",
+              "percEscrutado": 99.17,
+              "resultados": [
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 173880,
+                  "porcentaje": 44.14,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 153163,
+                  "porcentaje": 38.88,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 21472,
+                  "porcentaje": 5.45,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 12296,
+                  "porcentaje": 3.12,
+                  "posicion": 4
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 9361,
+                  "porcentaje": 2.37,
+                  "posicion": 5
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 4192,
+                  "porcentaje": 1.06,
+                  "posicion": 6
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 4054,
+                  "porcentaje": 1.02,
+                  "posicion": 7
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 3250,
+                  "porcentaje": 0.82,
+                  "posicion": 8
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 3011,
+                  "porcentaje": 0.76,
+                  "posicion": 9
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 2243,
+                  "porcentaje": 0.56,
+                  "posicion": 10
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 1824,
+                  "porcentaje": 0.46,
+                  "posicion": 11
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 1634,
+                  "porcentaje": 0.41,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 1622,
+                  "porcentaje": 0.41,
+                  "posicion": 13
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 1265,
+                  "porcentaje": 0.32,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 564,
+                  "porcentaje": 0.14,
+                  "posicion": 15
+                }
+              ]
+            },
+            "general_pueyrredon": {
+              "nombre": "General Pueyrredón",
+              "percEscrutado": 99.39,
+              "resultados": [
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 172337,
+                  "porcentaje": 49.30,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 108695,
+                  "porcentaje": 30.99,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 17327,
+                  "porcentaje": 4.94,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 10774,
+                  "porcentaje": 3.07,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 10771,
+                  "porcentaje": 3.07,
+                  "posicion": 5
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 5762,
+                  "porcentaje": 1.64,
+                  "posicion": 6
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 5613,
+                  "porcentaje": 1.60,
+                  "posicion": 7
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 3124,
+                  "porcentaje": 0.89,
+                  "posicion": 8
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 3111,
+                  "porcentaje": 0.88,
+                  "posicion": 9
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 2953,
+                  "porcentaje": 0.84,
+                  "posicion": 10
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 2891,
+                  "porcentaje": 0.82,
+                  "posicion": 11
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 2669,
+                  "porcentaje": 0.75,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 1841,
+                  "porcentaje": 0.52,
+                  "posicion": 13
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 1663,
+                  "porcentaje": 0.47,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 676,
+                  "porcentaje": 0.19,
+                  "posicion": 15
+                }
+              ]
+            },
+            "moron": {
+              "nombre": "Morón",
+              "percEscrutado": 99.06,
+              "resultados": [
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 82446,
+                  "porcentaje": 43.16,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 72832,
+                  "porcentaje": 38.12,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 11238,
+                  "porcentaje": 5.87,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 6540,
+                  "porcentaje": 3.42,
+                  "posicion": 4
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 4980,
+                  "porcentaje": 2.60,
+                  "posicion": 5
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 3091,
+                  "porcentaje": 1.61,
+                  "posicion": 6
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 1863,
+                  "porcentaje": 0.97,
+                  "posicion": 7
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 1791,
+                  "porcentaje": 0.93,
+                  "posicion": 8
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1443,
+                  "porcentaje": 0.75,
+                  "posicion": 9
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 1122,
+                  "porcentaje": 0.58,
+                  "posicion": 10
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 940,
+                  "porcentaje": 0.49,
+                  "posicion": 11
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 891,
+                  "porcentaje": 0.46,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 761,
+                  "porcentaje": 0.40,
+                  "posicion": 13
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 743,
+                  "porcentaje": 0.39,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 327,
+                  "porcentaje": 0.17,
+                  "posicion": 15
+                }
+              ]
+            },
+            "tres_de_febrero": {
+              "nombre": "Tres de Febrero",
+              "percEscrutado": 99.26,
+              "resultados": [
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 81930,
+                  "porcentaje": 42.84,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 74797,
+                  "porcentaje": 39.10,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 10804,
+                  "porcentaje": 5.64,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 5766,
+                  "porcentaje": 3.01,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 5109,
+                  "porcentaje": 2.67,
+                  "posicion": 5
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 3344,
+                  "porcentaje": 1.74,
+                  "posicion": 6
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 1760,
+                  "porcentaje": 0.92,
+                  "posicion": 7
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 1565,
+                  "porcentaje": 0.81,
+                  "posicion": 8
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 1206,
+                  "porcentaje": 0.63,
+                  "posicion": 9
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1176,
+                  "porcentaje": 0.61,
+                  "posicion": 10
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 1038,
+                  "porcentaje": 0.54,
+                  "posicion": 11
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 976,
+                  "porcentaje": 0.51,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 723,
+                  "porcentaje": 0.37,
+                  "posicion": 13
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 690,
+                  "porcentaje": 0.36,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 358,
+                  "porcentaje": 0.18,
+                  "posicion": 15
+                }
+              ]
+            },
+            "san_isidro": {
+              "nombre": "San Isidro",
+              "percEscrutado": 99.35,
+              "resultados": [
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 105296,
+                  "porcentaje": 57.71,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 47163,
+                  "porcentaje": 25.85,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 7747,
+                  "porcentaje": 4.24,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 5963,
+                  "porcentaje": 3.26,
+                  "posicion": 4
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 3898,
+                  "porcentaje": 2.13,
+                  "posicion": 5
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 2846,
+                  "porcentaje": 1.55,
+                  "posicion": 6
+                },
+                {
+                  "partido": "PARTIDO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 2284,
+                  "porcentaje": 1.25,
+                  "posicion": 7
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 2258,
+                  "porcentaje": 1.23,
+                  "posicion": 8
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 1135,
+                  "porcentaje": 0.62,
+                  "posicion": 9
+                },
+                {
+                  "partido": "MOVIMIENTO POLÍTICO SOCIAL Y CULTURAL PROYECTO SUR",
+                  "codigo": "proyecto_sur",
+                  "votos": 1057,
+                  "porcentaje": 0.57,
+                  "posicion": 10
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 823,
+                  "porcentaje": 0.45,
+                  "posicion": 11
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 729,
+                  "porcentaje": 0.39,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 620,
+                  "porcentaje": 0.33,
+                  "posicion": 13
+                }
+              ]
+            },
+            "tigre": {
+              "nombre": "Tigre",
+              "percEscrutado": 99.07,
+              "resultados": [
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 100608,
+                  "porcentaje": 45.91,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 83275,
+                  "porcentaje": 38.00,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 11477,
+                  "porcentaje": 5.23,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 6108,
+                  "porcentaje": 2.78,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 4932,
+                  "porcentaje": 2.21,
+                  "posicion": 5
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 2835,
+                  "porcentaje": 1.26,
+                  "posicion": 6
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 2011,
+                  "porcentaje": 0.93,
+                  "posicion": 7
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1698,
+                  "porcentaje": 0.76,
+                  "posicion": 8
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 1307,
+                  "porcentaje": 0.59,
+                  "posicion": 9
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 1216,
+                  "porcentaje": 0.55,
+                  "posicion": 10
+                },
+                {
+                  "partido": "MOVIMIENTO POLÍTICO SOCIAL Y CULTURAL PROYECTO SUR",
+                  "codigo": "proyecto_sur",
+                  "votos": 1048,
+                  "porcentaje": 0.47,
+                  "posicion": 11
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 937,
+                  "porcentaje": 0.42,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 881,
+                  "porcentaje": 0.40,
+                  "posicion": 13
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 728,
+                  "porcentaje": 0.33,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 391,
+                  "porcentaje": 0.17,
+                  "posicion": 15
+                }
+              ]
+            },
+            "moreno": {
+              "nombre": "Moreno",
+              "percEscrutado": 98.87,
+              "resultados": [
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 117332,
+                  "porcentaje": 49.82,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 79580,
+                  "porcentaje": 33.79,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 12640,
+                  "porcentaje": 5.36,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 6593,
+                  "porcentaje": 2.79,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 4051,
+                  "porcentaje": 1.72,
+                  "posicion": 5
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 3558,
+                  "porcentaje": 1.51,
+                  "posicion": 6
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 2890,
+                  "porcentaje": 1.22,
+                  "posicion": 7
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 1428,
+                  "porcentaje": 0.60,
+                  "posicion": 8
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 1394,
+                  "porcentaje": 0.55,
+                  "posicion": 9
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 1236,
+                  "porcentaje": 0.52,
+                  "posicion": 10
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 1199,
+                  "porcentaje": 0.50,
+                  "posicion": 11
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1184,
+                  "porcentaje": 0.50,
+                  "posicion": 12
+                },
+                {
+                  "partido": "MOVIMIENTO POLÍTICO SOCIAL Y CULTURAL PROYECTO SUR",
+                  "codigo": "proyecto_sur",
+                  "votos": 1143,
+                  "porcentaje": 0.48,
+                  "posicion": 13
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 938,
+                  "porcentaje": 0.39,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 436,
+                  "porcentaje": 0.18,
+                  "posicion": 15
+                }
+              ]
+            },
+            "san_miguel": {
+              "nombre": "San Miguel",
+              "percEscrutado": 98.88,
+              "resultados": [
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 71182,
+                  "porcentaje": 43.62,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 63035,
+                  "porcentaje": 38.63,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 9018,
+                  "porcentaje": 5.52,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 5004,
+                  "porcentaje": 3.06,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 3845,
+                  "porcentaje": 2.35,
+                  "posicion": 5
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 2397,
+                  "porcentaje": 1.46,
+                  "posicion": 6
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 2048,
+                  "porcentaje": 1.25,
+                  "posicion": 7
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1393,
+                  "porcentaje": 0.85,
+                  "posicion": 8
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 1118,
+                  "porcentaje": 0.68,
+                  "posicion": 9
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 943,
+                  "porcentaje": 0.57,
+                  "posicion": 10
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 925,
+                  "porcentaje": 0.56,
+                  "posicion": 11
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 695,
+                  "porcentaje": 0.42,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 656,
+                  "porcentaje": 0.40,
+                  "posicion": 13
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 586,
+                  "porcentaje": 0.35,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 323,
+                  "porcentaje": 0.19,
+                  "posicion": 15
+                }
+              ]
+            },
+            "merlo": {
+              "nombre": "Merlo",
+              "percEscrutado": 99.11,
+              "resultados": [
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 129170,
+                  "porcentaje": 47.97,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 88850,
+                  "porcentaje": 32.99,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 17600,
+                  "porcentaje": 6.53,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 8826,
+                  "porcentaje": 3.27,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 5245,
+                  "porcentaje": 1.94,
+                  "posicion": 5
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 4433,
+                  "porcentaje": 1.64,
+                  "posicion": 6
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 4301,
+                  "porcentaje": 1.59,
+                  "posicion": 7
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 1954,
+                  "porcentaje": 0.72,
+                  "posicion": 8
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 1831,
+                  "porcentaje": 0.68,
+                  "posicion": 9
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 1495,
+                  "porcentaje": 0.55,
+                  "posicion": 10
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 1442,
+                  "porcentaje": 0.53,
+                  "posicion": 11
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1318,
+                  "porcentaje": 0.48,
+                  "posicion": 12
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 1303,
+                  "porcentaje": 0.48,
+                  "posicion": 13
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 1236,
+                  "porcentaje": 0.45,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 554,
+                  "porcentaje": 0.20,
+                  "posicion": 15
+                }
+              ]
+            },
+            "lanus": {
+              "nombre": "Lanús",
+              "percEscrutado": 99.15,
+              "resultados": [
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 114452,
+                  "porcentaje": 45.07,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 93651,
+                  "porcentaje": 36.88,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 14837,
+                  "porcentaje": 5.84,
+                  "posicion": 3
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 6399,
+                  "porcentaje": 2.52,
+                  "posicion": 4
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 6365,
+                  "porcentaje": 2.50,
+                  "posicion": 5
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 4333,
+                  "porcentaje": 1.70,
+                  "posicion": 6
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 3196,
+                  "porcentaje": 1.25,
+                  "posicion": 7
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 2101,
+                  "porcentaje": 0.82,
+                  "posicion": 8
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 1592,
+                  "porcentaje": 0.62,
+                  "posicion": 9
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 1474,
+                  "porcentaje": 0.58,
+                  "posicion": 10
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 1449,
+                  "porcentaje": 0.57,
+                  "posicion": 11
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 1293,
+                  "porcentaje": 0.50,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 1291,
+                  "porcentaje": 0.50,
+                  "posicion": 13
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 1124,
+                  "porcentaje": 0.44,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 337,
+                  "porcentaje": 0.13,
+                  "posicion": 15
+                }
+              ]
+            },
+            "avellaneda": {
+              "nombre": "Avellaneda",
+              "percEscrutado": 98.70,
+              "resultados": [
+                {
+                  "partido": "ALIANZA FUERZA PATRIA",
+                  "codigo": "248",
+                  "votos": 95145,
+                  "porcentaje": 47.32,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA LA LIBERTAD AVANZA",
+                  "codigo": "110",
+                  "votos": 72497,
+                  "porcentaje": 36.05,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "372",
+                  "votos": 10614,
+                  "porcentaje": 5.27,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA PROVINCIAS UNIDAS",
+                  "codigo": "259",
+                  "votos": 4984,
+                  "porcentaje": 2.47,
+                  "posicion": 4
+                },
+                {
+                  "partido": "PROPUESTA FEDERAL PARA EL CAMBIO",
+                  "codigo": "258",
+                  "votos": 4977,
+                  "porcentaje": 2.47,
+                  "posicion": 5
+                },
+                {
+                  "partido": "NUESTRO NUEVO BUENOS AIRES",
+                  "codigo": "252",
+                  "votos": 3332,
+                  "porcentaje": 1.59,
+                  "posicion": 6
+                },
+                {
+                  "partido": "FRENTE PATRIOTA FEDERAL",
+                  "codigo": "11",
+                  "votos": 2323,
+                  "porcentaje": 1.15,
+                  "posicion": 7
+                },
+                {
+                  "partido": "COALICIÓN CÍVICA - A.R.I",
+                  "codigo": "316",
+                  "votos": 1642,
+                  "porcentaje": 0.81,
+                  "posicion": 8
+                },
+                {
+                  "partido": "ENCUENTRO POLÍTICO SOCIAL Y CULTURAL PROYECTO 613",
+                  "codigo": "proyecto613",
+                  "votos": 1159,
+                  "porcentaje": 0.57,
+                  "posicion": 9
+                },
+                {
+                  "partido": "MOVIMIENTO AVANZADA SOCIALISTA",
+                  "codigo": "mas",
+                  "votos": 948,
+                  "porcentaje": 0.47,
+                  "posicion": 10
+                },
+                {
+                  "partido": "ALIANZA IZOTPPIA",
+                  "codigo": "izotppia",
+                  "votos": 940,
+                  "porcentaje": 0.46,
+                  "posicion": 11
+                },
+                {
+                  "partido": "ALIANZA UNIÓN FEDERAL",
+                  "codigo": "317",
+                  "votos": 881,
+                  "porcentaje": 0.43,
+                  "posicion": 12
+                },
+                {
+                  "partido": "ALIANZA NUEVOS AIRES",
+                  "codigo": "nuevos_aires",
+                  "votos": 787,
+                  "porcentaje": 0.38,
+                  "posicion": 13
+                },
+                {
+                  "partido": "UNIÓN LIBERAL",
+                  "codigo": "union_liberal",
+                  "votos": 676,
+                  "porcentaje": 0.33,
+                  "posicion": 14
+                },
+                {
+                  "partido": "SI UBER AR",
+                  "codigo": "si_uber_ar",
+                  "votos": 283,
+                  "porcentaje": 0.14,
+                  "posicion": 15
+                }
+              ]
+            }
+          }
+        },
+        "caba": {
+          "nombre": "Ciudad Autónoma de Buenos Aires",
+          "codigo": "01",
+          "comunas": {
+            "comuna_1": {
+              "nombre": "Comuna 1",
+              "barrios": ["Retiro", "San Nicolás", "Puerto Madero", "San Telmo", "Montserrat", "Constitución"],
+              "censo": 0,
+              "mesasTotales": 0,
+              "mesasEscrutadas": 0,
+              "percEscrutado": 0,
+              "votosValidos": 0,
+              "votosTotales": 0,
+              "participacion": 0,
+              "resultados": []
+            }
+          }
+        }
+      }
+    },
+    "2025_legislativas_provinciales": {
+      "tipo": "Legislativas Provinciales",
+      "fecha": "2025-09-XX",
+      "nombre": "Elecciones Legislativas Provinciales Buenos Aires 2025",
+      "categoria": "Diputados Provinciales",
+      "provincias": {
+        "buenos_aires": {
+          "nombre": "Buenos Aires",
+          "codigo": "02",
+          "distritos": {
+            "la_matanza": {
+              "nombre": "La Matanza",
+              "percEscrutado": 98.67,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 53.36,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 28.62,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 7.49,
+                  "posicion": 3
+                }
+              ]
+            },
+            "lomas_de_zamora": {
+              "nombre": "Lomas de Zamora",
+              "percEscrutado": 99.04,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 56.09,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 27.68,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 4.93,
+                  "posicion": 3
+                }
+              ]
+            },
+            "quilmes": {
+              "nombre": "Quilmes",
+              "percEscrutado": 99.38,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 48.46,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 31.26,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 6.28,
+                  "posicion": 3
+                }
+              ]
+            },
+            "almirante_brown": {
+              "nombre": "Almirante Brown",
+              "percEscrutado": 99.57,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 54.22,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 28.24,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 5.79,
+                  "posicion": 3
+                }
+              ]
+            },
+            "la_plata": {
+              "nombre": "La Plata",
+              "percEscrutado": 99.19,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 44.09,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 36.49,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 5.53,
+                  "posicion": 3
+                }
+              ]
+            },
+            "moron": {
+              "nombre": "Morón",
+              "percEscrutado": 98.32,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 43.94,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 39.27,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 5.86,
+                  "posicion": 3
+                }
+              ]
+            },
+            "general_pueyrredon": {
+              "nombre": "General Pueyrredón",
+              "percEscrutado": 98.46,
+              "resultados": [
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 38.14,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 20.42,
+                  "posicion": 2
+                },
+                {
+                  "partido": "ACCION MARPLATENSE",
+                  "codigo": "accion_marplatense",
+                  "votos": 0,
+                  "porcentaje": 19.09,
+                  "posicion": 3
+                }
+              ]
+            },
+            "tres_de_febrero": {
+              "nombre": "Tres de Febrero",
+              "percEscrutado": 98.52,
+              "resultados": [
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 45.67,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 41.25,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 5.03,
+                  "posicion": 3
+                }
+              ]
+            },
+            "san_isidro": {
+              "nombre": "San Isidro",
+              "percEscrutado": 99.15,
+              "resultados": [
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 48.78,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 23.93,
+                  "posicion": 2
+                },
+                {
+                  "partido": "ACCION VECINAL SAN ISIDRO ES DIALOGAR",
+                  "codigo": "accion_vecinal_si",
+                  "votos": 0,
+                  "porcentaje": 15.21,
+                  "posicion": 3
+                }
+              ]
+            },
+            "tigre": {
+              "nombre": "Tigre",
+              "percEscrutado": 98.62,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 34.45,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 32.61,
+                  "posicion": 2
+                },
+                {
+                  "partido": "SOMOS BUENOS AIRES",
+                  "codigo": "somos_ba",
+                  "votos": 0,
+                  "porcentaje": 18.19,
+                  "posicion": 3
+                }
+              ]
+            },
+            "moreno": {
+              "nombre": "Moreno",
+              "percEscrutado": 97.78,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 54.29,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 29.89,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 4.44,
+                  "posicion": 3
+                }
+              ]
+            },
+            "san_miguel": {
+              "nombre": "San Miguel",
+              "percEscrutado": 99.60,
+              "resultados": [
+                {
+                  "partido": "PRIMERO SAN MIGUEL",
+                  "codigo": "primero_sm",
+                  "votos": 0,
+                  "porcentaje": 39.40,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 32.69,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 19.23,
+                  "posicion": 3
+                }
+              ]
+            },
+            "merlo": {
+              "nombre": "Merlo",
+              "percEscrutado": 98.23,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 44.17,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 29.19,
+                  "posicion": 2
+                },
+                {
+                  "partido": "AGRUPACION CRECER DE MERLO",
+                  "codigo": "crecer_merlo",
+                  "votos": 0,
+                  "porcentaje": 6.95,
+                  "posicion": 3
+                }
+              ]
+            },
+            "lanus": {
+              "nombre": "Lanús",
+              "percEscrutado": 98.92,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 49.32,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 32.04,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 6.15,
+                  "posicion": 3
+                }
+              ]
+            },
+            "avellaneda": {
+              "nombre": "Avellaneda",
+              "percEscrutado": 98.92,
+              "resultados": [
+                {
+                  "partido": "FUERZA PATRIA",
+                  "codigo": "fuerza_patria",
+                  "votos": 0,
+                  "porcentaje": 64.37,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "lla",
+                  "votos": 0,
+                  "porcentaje": 26.56,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FTE DE IZQ. Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "fit_u",
+                  "votos": 0,
+                  "porcentaje": 3.04,
+                  "posicion": 3
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "2023_generales": {
+      "tipo": "Generales",
+      "fecha": "2023-10-22",
+      "nombre": "Elecciones Generales 2023",
+      "categoria": "Diputados Nacionales",
+      "provincias": {
+        "buenos_aires": {
+          "nombre": "Buenos Aires",
+          "codigo": "02",
+          "distritos": {
+            "la_matanza": {
+              "nombre": "La Matanza",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 418256,
+                  "porcentaje": 53.73,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 174430,
+                  "porcentaje": 22.41,
+                  "posicion": 2
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 143504,
+                  "porcentaje": 18.44,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 42231,
+                  "porcentaje": 5.43,
+                  "posicion": 4
+                }
+              ]
+            },
+            "lomas_de_zamora": {
+              "nombre": "Lomas de Zamora",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 197942,
+                  "porcentaje": 49.82,
+                  "posicion": 1
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 101313,
+                  "porcentaje": 25.5,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 80258,
+                  "porcentaje": 20.2,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 17800,
+                  "porcentaje": 4.48,
+                  "posicion": 4
+                }
+              ]
+            },
+            "quilmes": {
+              "nombre": "Quilmes",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 184225,
+                  "porcentaje": 50.91,
+                  "posicion": 1
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 103460,
+                  "porcentaje": 28.59,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 61907,
+                  "porcentaje": 17.11,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 12245,
+                  "porcentaje": 3.38,
+                  "posicion": 4
+                }
+              ]
+            },
+            "almirante_brown": {
+              "nombre": "Almirante Brown",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 181013,
+                  "porcentaje": 54.12,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 74488,
+                  "porcentaje": 22.27,
+                  "posicion": 2
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 63061,
+                  "porcentaje": 18.85,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 15915,
+                  "porcentaje": 4.76,
+                  "posicion": 4
+                }
+              ]
+            },
+            "la_plata": {
+              "nombre": "La Plata",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 166479,
+                  "porcentaje": 38.3,
+                  "posicion": 1
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 165873,
+                  "porcentaje": 38.16,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 80442,
+                  "porcentaje": 18.51,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 21881,
+                  "porcentaje": 5.03,
+                  "posicion": 4
+                }
+              ]
+            },
+            "general_pueyrredon": {
+              "nombre": "General Pueyrredón",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 161375,
+                  "porcentaje": 41.2,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ENCUENTRO MARPLATENSE",
+                  "codigo": "2103",
+                  "votos": 141788,
+                  "porcentaje": 36.2,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 75696,
+                  "porcentaje": 19.33,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 12797,
+                  "porcentaje": 3.27,
+                  "posicion": 4
+                }
+              ]
+            },
+            "moron": {
+              "nombre": "Morón",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 91100,
+                  "porcentaje": 43.76,
+                  "posicion": 1
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 65701,
+                  "porcentaje": 31.56,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 42638,
+                  "porcentaje": 20.48,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 8742,
+                  "porcentaje": 4.2,
+                  "posicion": 4
+                }
+              ]
+            },
+            "tres_de_febrero": {
+              "nombre": "Tres de Febrero",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 99172,
+                  "porcentaje": 46.96,
+                  "posicion": 1
+                },
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 69875,
+                  "porcentaje": 33.09,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 33963,
+                  "porcentaje": 16.08,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 8175,
+                  "porcentaje": 3.87,
+                  "posicion": 4
+                }
+              ]
+            },
+            "san_isidro": {
+              "nombre": "San Isidro",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 98193,
+                  "porcentaje": 48.52,
+                  "posicion": 1
+                },
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 54206,
+                  "porcentaje": 26.79,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 42428,
+                  "porcentaje": 20.97,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 7541,
+                  "porcentaje": 3.73,
+                  "posicion": 4
+                }
+              ]
+            },
+            "tigre": {
+              "nombre": "Tigre",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 120226,
+                  "porcentaje": 50.31,
+                  "posicion": 1
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 57957,
+                  "porcentaje": 24.25,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 51802,
+                  "porcentaje": 21.68,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 8979,
+                  "porcentaje": 3.76,
+                  "posicion": 4
+                }
+              ]
+            },
+            "moreno": {
+              "nombre": "Moreno",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 151586,
+                  "porcentaje": 57.54,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 64552,
+                  "porcentaje": 24.5,
+                  "posicion": 2
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 36588,
+                  "porcentaje": 13.89,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 10705,
+                  "porcentaje": 4.06,
+                  "posicion": 4
+                }
+              ]
+            },
+            "san_miguel": {
+              "nombre": "San Miguel",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 86328,
+                  "porcentaje": 48.01,
+                  "posicion": 1
+                },
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 55855,
+                  "porcentaje": 31.06,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 31314,
+                  "porcentaje": 17.41,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 6334,
+                  "porcentaje": 3.52,
+                  "posicion": 4
+                }
+              ]
+            },
+            "merlo": {
+              "nombre": "Merlo",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 127900,
+                  "porcentaje": 43.11,
+                  "posicion": 1
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 69597,
+                  "porcentaje": 23.46,
+                  "posicion": 2
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 53370,
+                  "porcentaje": 17.99,
+                  "posicion": 3
+                },
+                {
+                  "partido": "AGRUPACION CRECER DE MERLO",
+                  "codigo": "933",
+                  "votos": 30069,
+                  "porcentaje": 10.13,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 15756,
+                  "porcentaje": 5.31,
+                  "posicion": 5
+                }
+              ]
+            },
+            "lanus": {
+              "nombre": "Lanús",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 126006,
+                  "porcentaje": 44.61,
+                  "posicion": 1
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 98206,
+                  "porcentaje": 34.77,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 46423,
+                  "porcentaje": 16.43,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 11848,
+                  "porcentaje": 4.19,
+                  "posicion": 4
+                }
+              ]
+            },
+            "avellaneda": {
+              "nombre": "Avellaneda",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "UNION POR LA PATRIA",
+                  "codigo": "134",
+                  "votos": 125911,
+                  "porcentaje": 56.65,
+                  "posicion": 1
+                },
+                {
+                  "partido": "JUNTOS POR EL CAMBIO",
+                  "codigo": "132",
+                  "votos": 50321,
+                  "porcentaje": 22.64,
+                  "posicion": 2
+                },
+                {
+                  "partido": "LA LIBERTAD AVANZA",
+                  "codigo": "135",
+                  "votos": 38820,
+                  "porcentaje": 17.47,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y TRABAJADORES UNIDAD",
+                  "codigo": "136",
+                  "votos": 7201,
+                  "porcentaje": 3.24,
+                  "posicion": 4
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "2021_legislativas": {
+      "tipo": "Legislativas Nacionales",
+      "fecha": "2021-11-14",
+      "nombre": "Elecciones Legislativas Nacionales 2021",
+      "categoria": "Diputados Nacionales",
+      "provincias": {
+        "buenos_aires": {
+          "nombre": "Buenos Aires",
+          "codigo": "02",
+          "distritos": {
+            "la_matanza": {
+              "nombre": "La Matanza",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 343707,
+                  "porcentaje": 46.63,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 208822,
+                  "porcentaje": 28.33,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 71331,
+                  "porcentaje": 9.68,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 52773,
+                  "porcentaje": 7.16,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 34394,
+                  "porcentaje": 4.67,
+                  "posicion": 5
+                },
+                {
+                  "partido": "PARTIDO UNION CELESTE Y BLANCO",
+                  "codigo": "27",
+                  "votos": 25993,
+                  "porcentaje": 3.53,
+                  "posicion": 6
+                }
+              ]
+            },
+            "lomas_de_zamora": {
+              "nombre": "Lomas de Zamora",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 173712,
+                  "porcentaje": 47.34,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 122349,
+                  "porcentaje": 33.34,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 28144,
+                  "porcentaje": 7.67,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 28063,
+                  "porcentaje": 7.65,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 14659,
+                  "porcentaje": 4.0,
+                  "posicion": 5
+                }
+              ]
+            },
+            "quilmes": {
+              "nombre": "Quilmes",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 140259,
+                  "porcentaje": 40.84,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 135737,
+                  "porcentaje": 39.52,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 23762,
+                  "porcentaje": 6.92,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 22381,
+                  "porcentaje": 6.52,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 11569,
+                  "porcentaje": 3.37,
+                  "posicion": 5
+                },
+                {
+                  "partido": "PARTIDO UNION CELESTE Y BLANCO",
+                  "codigo": "27",
+                  "votos": 9755,
+                  "porcentaje": 2.84,
+                  "posicion": 6
+                }
+              ]
+            },
+            "almirante_brown": {
+              "nombre": "Almirante Brown",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 153679,
+                  "porcentaje": 48.16,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 92851,
+                  "porcentaje": 29.1,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 24789,
+                  "porcentaje": 7.77,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 22290,
+                  "porcentaje": 6.99,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 15034,
+                  "porcentaje": 4.71,
+                  "posicion": 5
+                },
+                {
+                  "partido": "PARTIDO UNION CELESTE Y BLANCO",
+                  "codigo": "27",
+                  "votos": 10440,
+                  "porcentaje": 3.27,
+                  "posicion": 6
+                }
+              ]
+            },
+            "la_plata": {
+              "nombre": "La Plata",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 187828,
+                  "porcentaje": 46.0,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 141384,
+                  "porcentaje": 34.62,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 32292,
+                  "porcentaje": 7.91,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 28510,
+                  "porcentaje": 6.98,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 18348,
+                  "porcentaje": 4.49,
+                  "posicion": 5
+                }
+              ]
+            },
+            "general_pueyrredon": {
+              "nombre": "General Pueyrredón",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 170132,
+                  "porcentaje": 46.7,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 101909,
+                  "porcentaje": 27.98,
+                  "posicion": 2
+                },
+                {
+                  "partido": "ACCION MARPLATENSE",
+                  "codigo": "364",
+                  "votos": 26730,
+                  "porcentaje": 7.34,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 26558,
+                  "porcentaje": 7.29,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 21763,
+                  "porcentaje": 5.97,
+                  "posicion": 5
+                },
+                {
+                  "partido": "CREAR MAR DEL PLATA",
+                  "codigo": "913",
+                  "votos": 17182,
+                  "porcentaje": 4.72,
+                  "posicion": 6
+                }
+              ]
+            },
+            "moron": {
+              "nombre": "Morón",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 87803,
+                  "porcentaje": 48.88,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 68636,
+                  "porcentaje": 38.21,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 14820,
+                  "porcentaje": 8.25,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 8383,
+                  "porcentaje": 4.67,
+                  "posicion": 4
+                }
+              ]
+            },
+            "tres_de_febrero": {
+              "nombre": "Tres de Febrero",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 90890,
+                  "porcentaje": 44.08,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 71004,
+                  "porcentaje": 34.44,
+                  "posicion": 2
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 17044,
+                  "porcentaje": 8.27,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 14047,
+                  "porcentaje": 6.81,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 7520,
+                  "porcentaje": 3.65,
+                  "posicion": 5
+                },
+                {
+                  "partido": "PARTIDO UNION CELESTE Y BLANCO",
+                  "codigo": "27",
+                  "votos": 5667,
+                  "porcentaje": 2.75,
+                  "posicion": 6
+                }
+              ]
+            },
+            "san_isidro": {
+              "nombre": "San Isidro",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 96282,
+                  "porcentaje": 48.36,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 42343,
+                  "porcentaje": 21.27,
+                  "posicion": 2
+                },
+                {
+                  "partido": "CONVOCACION CIVICA POR SAN ISIDRO",
+                  "codigo": "2000",
+                  "votos": 30468,
+                  "porcentaje": 15.3,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 15193,
+                  "porcentaje": 7.63,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 9563,
+                  "porcentaje": 4.8,
+                  "posicion": 5
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 5229,
+                  "porcentaje": 2.63,
+                  "posicion": 6
+                }
+              ]
+            },
+            "tigre": {
+              "nombre": "Tigre",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 89749,
+                  "porcentaje": 39.59,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 86336,
+                  "porcentaje": 38.09,
+                  "posicion": 2
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 17773,
+                  "porcentaje": 7.84,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 16616,
+                  "porcentaje": 7.33,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 8698,
+                  "porcentaje": 3.84,
+                  "posicion": 5
+                },
+                {
+                  "partido": "PARTIDO UNION CELESTE Y BLANCO",
+                  "codigo": "27",
+                  "votos": 7496,
+                  "porcentaje": 3.31,
+                  "posicion": 6
+                }
+              ]
+            },
+            "moreno": {
+              "nombre": "Moreno",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 112249,
+                  "porcentaje": 45.33,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 71523,
+                  "porcentaje": 28.88,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 22849,
+                  "porcentaje": 9.23,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 15950,
+                  "porcentaje": 6.44,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 9331,
+                  "porcentaje": 3.77,
+                  "posicion": 5
+                },
+                {
+                  "partido": "PARTIDO UNION CELESTE Y BLANCO",
+                  "codigo": "27",
+                  "votos": 8466,
+                  "porcentaje": 3.42,
+                  "posicion": 6
+                },
+                {
+                  "partido": "ENCUENTRO VECINAL EN ACCION DE MORENO",
+                  "codigo": "860",
+                  "votos": 4826,
+                  "porcentaje": 1.95,
+                  "posicion": 7
+                },
+                {
+                  "partido": "PARTIDO REPUBLICANO FEDERAL",
+                  "codigo": "314",
+                  "votos": 2434,
+                  "porcentaje": 0.98,
+                  "posicion": 8
+                }
+              ]
+            },
+            "san_miguel": {
+              "nombre": "San Miguel",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 82303,
+                  "porcentaje": 49.65,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 55781,
+                  "porcentaje": 33.65,
+                  "posicion": 2
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 11394,
+                  "porcentaje": 6.87,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 11015,
+                  "porcentaje": 6.65,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 5262,
+                  "porcentaje": 3.17,
+                  "posicion": 5
+                }
+              ]
+            },
+            "merlo": {
+              "nombre": "Merlo",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 119295,
+                  "porcentaje": 43.09,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 78706,
+                  "porcentaje": 28.43,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 29140,
+                  "porcentaje": 10.53,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 17667,
+                  "porcentaje": 6.38,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 16966,
+                  "porcentaje": 6.13,
+                  "posicion": 5
+                },
+                {
+                  "partido": "PARTIDO UNION CELESTE Y BLANCO",
+                  "codigo": "27",
+                  "votos": 10070,
+                  "porcentaje": 3.64,
+                  "posicion": 6
+                },
+                {
+                  "partido": "PARTIDO REPUBLICANO FEDERAL",
+                  "codigo": "314",
+                  "votos": 2597,
+                  "porcentaje": 0.94,
+                  "posicion": 7
+                },
+                {
+                  "partido": "PARTIDO VOCACION SOCIAL",
+                  "codigo": "317",
+                  "votos": 2390,
+                  "porcentaje": 0.86,
+                  "posicion": 8
+                }
+              ]
+            },
+            "lanus": {
+              "nombre": "Lanús",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 109957,
+                  "porcentaje": 41.15,
+                  "posicion": 1
+                },
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 107708,
+                  "porcentaje": 40.31,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 19797,
+                  "porcentaje": 7.41,
+                  "posicion": 3
+                },
+                {
+                  "partido": "ALIANZA AVANZA LIBERTAD",
+                  "codigo": "503",
+                  "votos": 19198,
+                  "porcentaje": 7.18,
+                  "posicion": 4
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 10552,
+                  "porcentaje": 3.95,
+                  "posicion": 5
+                }
+              ]
+            },
+            "avellaneda": {
+              "nombre": "Avellaneda",
+              "percEscrutado": 99.0,
+              "resultados": [
+                {
+                  "partido": "FRENTE DE TODOS",
+                  "codigo": "507",
+                  "votos": 94378,
+                  "porcentaje": 48.94,
+                  "posicion": 1
+                },
+                {
+                  "partido": "ALIANZA JUNTOS",
+                  "codigo": "506",
+                  "votos": 75871,
+                  "porcentaje": 39.34,
+                  "posicion": 2
+                },
+                {
+                  "partido": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+                  "codigo": "504",
+                  "votos": 14344,
+                  "porcentaje": 7.44,
+                  "posicion": 3
+                },
+                {
+                  "partido": "FRENTE VAMOS CON VOS",
+                  "codigo": "508",
+                  "votos": 8245,
+                  "porcentaje": 4.28,
+                  "posicion": 4
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "partidos": {
+    "110": {
+      "nombre": "LA LIBERTAD AVANZA",
+      "nombreCorto": "LLA",
+      "color": "#9400D3",
+      "siglas": "LLA"
+    },
+    "248": {
+      "nombre": "FUERZA PATRIA",
+      "nombreCorto": "UP",
+      "color": "#0099CC",
+      "siglas": "UP"
+    },
+    "372": {
+      "nombre": "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD",
+      "nombreCorto": "FIT-U",
+      "color": "#DC143C",
+      "siglas": "FIT-U"
+    },
+    "258": {
+      "nombre": "PROPUESTA FEDERAL",
+      "nombreCorto": "PF",
+      "color": "#FFD700",
+      "siglas": "PF"
+    },
+    "252": {
+      "nombre": "PARTIDO NUEVO BA",
+      "nombreCorto": "PNBA",
+      "color": "#20B2AA",
+      "siglas": "PNBA"
+    },
+    "265": {
+      "nombre": "PROYECTO SUR",
+      "nombreCorto": "PS",
+      "color": "#FF6347",
+      "siglas": "PS"
+    },
+    "316": {
+      "nombre": "COALICIÓN CÍVICA ARI",
+      "nombreCorto": "CC-ARI",
+      "color": "#FFA500",
+      "siglas": "CC"
+    },
+    "11": {
+      "nombre": "FRENTE PATRIOTA",
+      "nombreCorto": "FP",
+      "color": "#8B4513",
+      "siglas": "FP"
+    },
+    "259": {
+      "nombre": "PROVINCIAS UNIDAS",
+      "nombreCorto": "PU",
+      "color": "#4682B4",
+      "siglas": "PU"
+    },
+    "317": {
+      "nombre": "UNIÓN FEDERAL",
+      "nombreCorto": "UF",
+      "color": "#9370DB",
+      "siglas": "UF"
+    }
+  }
+}
